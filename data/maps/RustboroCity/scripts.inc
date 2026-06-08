@@ -239,6 +239,22 @@ RustboroCity_EventScript_Man2::
 	release
 	end
 
+RustboroCity_EventScript_SkateboardBoy::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_SKATEBOARD, RustboroCity_EventScript_SkateboardBoyReceived
+	msgbox RustboroCity_Text_TryThisSkateboard, MSGBOX_DEFAULT
+	giveitem ITEM_SKATEBOARD
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_SKATEBOARD
+	release
+	end
+
+RustboroCity_EventScript_SkateboardBoyReceived::
+	msgbox RustboroCity_Text_SkateboardTakesPractice, MSGBOX_DEFAULT
+	release
+	end
+
 RustboroCity_EventScript_StolenGoodsTrigger0::
 	lockall
 	setobjectxyperm LOCALID_RUSTBORO_DEVON_EMPLOYEE, 14, 21
@@ -1086,6 +1102,16 @@ RustboroCity_Text_TradePokemonGrowFast:
 	.string "someone grows fast.\p"
 	.string "But if you don't have certain GYM\n"
 	.string "BADGES, it may not obey you…$"
+
+RustboroCity_Text_TryThisSkateboard:
+	.string "RUSTBORO's streets are perfect for\n"
+	.string "trying out new gear.\p"
+	.string "Here, take this SKATEBOARD!$"
+
+RustboroCity_Text_SkateboardTakesPractice:
+	.string "A SKATEBOARD takes practice.\p"
+	.string "Keep it with you until you find the\n"
+	.string "right place to ride.$"
 
 RustboroCity_Text_OutOfTheWay:
 	.string "Get out!\n"

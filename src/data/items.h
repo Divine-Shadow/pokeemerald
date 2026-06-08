@@ -3244,13 +3244,14 @@ const struct Item gItems[] =
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
     },
 
-    [ITEM_10B] =
+    [ITEM_SKATEBOARD] =
     {
-        .name = _("????????"),
-        .itemId = ITEM_NONE,
+        .name = _("SKATEBOARD"),
+        .itemId = ITEM_SKATEBOARD,
         .price = 0,
-        .description = sDummyDesc,
-        .pocket = POCKET_ITEMS,
+        .description = sSkateboardDesc,
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
     },

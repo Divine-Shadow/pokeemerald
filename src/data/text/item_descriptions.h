@@ -1012,6 +1012,11 @@ static const u8 sContestPassDesc[] = _(
     "for entering\n"
     "POKéMON CONTESTS.");
 
+static const u8 sSkateboardDesc[] = _(
+    "A sturdy board\n"
+    "built for rolling\n"
+    "around town.");
+
 static const u8 sWailmerPailDesc[] = _(
     "A tool used for\n"
     "watering BERRIES\n"
